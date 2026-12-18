@@ -1,4 +1,4 @@
-FROM ruby:3.4-alpine@sha256:0660237f3c57561fc4b18f360caaa4ba00bc4dae5f1ccc23130b32c822af6ec9
+FROM ruby:3.4-alpine@sha256:9dcabcff41be1383e226da7504827406e535d3b694763881608240759dc68cdc
 
 # Dependencies
 RUN apk add --no-cache gcompat tzdata shared-mime-info libpq
